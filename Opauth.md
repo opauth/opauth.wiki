@@ -1,0 +1,9 @@
+Opauth is a __multi-provider authentication framework__ for PHP, inspired by [OmniAuth for Ruby](https://github.com/intridea/omniauth).
+
+__This project is still under heavy development. DO NOT USE.__  
+Initial stable release is scheduled for late May 2012.
+
+See also
+--------
+
+- [Strategy contribution guide](https://github.com/uzyn/opauth/wiki/Strategy-Contribution-Guide)
