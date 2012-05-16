@@ -1,6 +1,3 @@
-Available strategies
---------------------
-
 Provider-specific:
 
 - [Facebook](https://github.com/uzyn/opauth-facebook)
