@@ -7,4 +7,5 @@ See also
 --------
 
 - [List of strategies](https://github.com/uzyn/opauth/wiki/List-of-strategies)
+- [Auth response](https://github.com/uzyn/opauth/wiki/Auth-response)
 - [Strategy contribution guide](https://github.com/uzyn/opauth/wiki/Strategy-Contribution-Guide)
