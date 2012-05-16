@@ -6,4 +6,5 @@ Initial stable release is scheduled for late May 2012.
 See also
 --------
 
+- [List of strategies](https://github.com/uzyn/opauth/wiki/List-of-strategies)
 - [Strategy contribution guide](https://github.com/uzyn/opauth/wiki/Strategy-Contribution-Guide)
