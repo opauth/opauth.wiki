@@ -1,12 +1,11 @@
 
-
 Samples
 --------
  - [Quickstart configuration](https://github.com/uzyn/opauth/blob/master/example/opauth.conf.php.default)
 
  - [Advanced configuration](https://github.com/uzyn/opauth/blob/master/example/opauth.conf.php.advanced)
 
-How do I have 2 different Facebook strategy configurations?
+<a name="multi"></a>How do I have 2 different Facebook strategy configurations?
 ------------------------------------------------------------
 So, you have 2 separate [Facebook apps](https://developers.facebook.com/apps/), and you would like to define 2 different configurations (`app_id`, `app_secret`, etc) for [Facebook strategy](https://github.com/uzyn/opauth-facebook).
 
