@@ -5,7 +5,7 @@ Format
 (TODO)
 
 
-<a href="error-response"></a>Error response
+<a name="error-response"></a>Error response
 --------------
 Upon authentication error, Opauth sends the following auth response to `callback_url`.
 
