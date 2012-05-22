@@ -25,7 +25,10 @@ Format
 --------------
 Upon authentication error, Opauth sends the following auth response to `callback_url`.
 
-`error` (required)
+* `provider` (required) - The provider with which the user authenticated (e.g. 'Twitter' or 'Facebook')
+* `code` (required) - A short string or number representing the type of error encountered. Use provider's error code, if it is available, or make one up if it is not, eg. `access_token_error`.
+* `message` (optional) - A user-friendly error message, in English.
+* `raw` - Any raw data obtained before the error occurs, eg. returned data from provider.
 
 Credits
 -------
