@@ -1,3 +1,5 @@
+**THIS PAGE IS OUTDATED. To be updated soon with the release of Opauth v0.1.0**
+
 So you want to develop an Opauth strategy.
 
 ## Template
