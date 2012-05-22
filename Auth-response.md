@@ -1,6 +1,6 @@
 Auth response is the PHP array resulted from successful authentication with Opauth.
 
-Format
+Auth response array format
 ------
 * `provider` (required) - The provider with which the user authenticated (e.g. 'Twitter' or 'Facebook')
 * `uid` (required) - An identifier unique to the given provider, such as a Twitter user ID.
