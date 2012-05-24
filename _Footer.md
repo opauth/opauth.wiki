@@ -1,0 +1,1 @@
+Questions? Ask us on [Google Groups](https://groups.google.com/group/opauth) or IRC (#opauth on [Freenode](http://webchat.freenode.net/?channels=opauth&uio=d4))
