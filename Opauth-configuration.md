@@ -3,10 +3,6 @@ Instantiation of Opauth class expects a configuration array as input.
 Configuration array
 -------------------
 
-Note:  
-`{placeholder}` can be used for string-based parameters for it to be replaced by similarly-named config values.  
-Eg., `{path}` would be replaced to `'/'` (if `path` value is set to that)
-
 * `$config = array(`
 
   * `path` - _(string)_ Path where Opauth is accessed. 
@@ -63,15 +59,27 @@ Eg., `{path}` would be replaced to `'/'` (if `path` value is set to that)
         ```
 * `);`
 
+Opauth config, `$config` can then be passed to Opauth during instantiation as follows:
+```php
+<?php
+require 'path_to_opauth/Opauth.php';
+$Opauth = new Opauth( $config );
+```
+
+Note:  
+`{placeholder}` can be used for string-based parameters for it to be replaced by similarly-named config values.  
+Eg., `{path}` would be replaced to `'/'` (if `path` value is set to that)
+
+
 Samples
 --------
  - [Quickstart configuration](https://github.com/uzyn/opauth/blob/master/example/opauth.conf.php.default)
 
  - [Advanced configuration](https://github.com/uzyn/opauth/blob/master/example/opauth.conf.php.advanced)
 
-<a name="multi"></a>How do I have 2 different Facebook strategy configurations?
+<a name="multi"></a>Guide to multiple configurations for a single strategy
 ------------------------------------------------------------
-So, you have 2 separate [Facebook apps](https://developers.facebook.com/apps/), and you would like to define 2 different configurations (`app_id`, `app_secret`, etc) for [Facebook strategy](https://github.com/uzyn/opauth-facebook).
+For the purpose of illustration, let's assume that you have 2 separate [Facebook apps](https://developers.facebook.com/apps/), and you would like to define 2 different configurations (`app_id`, `app_secret`, etc) for [Facebook strategy](https://github.com/uzyn/opauth-facebook).
 
 Firstly, you will only need to have a single installation of Facebook strategy.
 
