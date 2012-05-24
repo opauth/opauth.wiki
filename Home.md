@@ -1,6 +1,6 @@
 ![Opauth logo](https://github.com/uzyn/opauth.org/raw/master/images/opauth-logo-300px-transparent.png)
 
-Opauth is a multi-provider authentication framework for PHP, inspired by [OmniAuth for Ruby](https://github.com/intridea/omniauth).
+Opauth is a multi-provider authentication framework for PHP.
 
 **Current version:** 0.2.0
 
