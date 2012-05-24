@@ -1,4 +1,5 @@
-- [[Home]] with installation and usage instructions
+- [[Home]]  
+  with installation and usage instructions
 - [[List of strategies]]
 - [[Opauth configuration]]
   - [Guide to multiple configurations for a single strategy](https://github.com/uzyn/opauth/wiki/Opauth-configuration#wiki-multi)
