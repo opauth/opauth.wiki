@@ -1,4 +1,3 @@
-
 - [List of strategies](https://github.com/uzyn/opauth/wiki/List-of-strategies)
 - [Opauth configuration](https://github.com/uzyn/opauth/wiki/Opauth-configuration)
   - [Guide to multiple configurations for a single strategy](https://github.com/uzyn/opauth/wiki/Opauth-configuration#wiki-multi)
