@@ -21,8 +21,8 @@ Auth response array format
     * `secret` - Supplied by OAuth providers, the access token secret.
   * `raw` - An array of all information gather about a user. It should be converted to array before returning to the user, eg. `json_decode` if it's in JSON. May contain repeat information from the above.
 * `timestamp` - Time (in ISO 8601 format) when this auth was prepared. 
-   Used as a security measure against `security_timeout`. See [[Security in Opauth]].
-* `signature` - A signature by Opauth to ensure that the enclosed data in this response is valid and unaltered. See [[Security in Opauth]].
+   Used as a security measure against `security_timeout`. See [[Security in Opauth|Security]] for more info.
+* `signature` - A signature by Opauth to ensure that the enclosed data in this response is valid and unaltered. See [[Security in Opauth|Security]] for more info.
 
 
 <a name="error-response"></a>Error response
