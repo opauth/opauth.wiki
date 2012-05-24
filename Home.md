@@ -55,17 +55,7 @@ git clone git://github.com/uzyn/opauth-facebook.git Facebook
 ###iii. As plugin on other PHP frameworks
 If you are using any of the following PHP frameworks, you can install Opauth as a plugin or extension. Follow the instructions at the respective packages:
 
- - [CakePHP](https://github.com/uzyn/cakephp-opauth) (maintained by @uzyn)
- - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by @kahwee)
+ - [CakePHP](https://github.com/uzyn/cakephp-opauth) (maintained by [uzyn](https://github.com/uzyn))
+ - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by [kahwee](https://github.com/kahwee))
 
 Made a plugin? Edit this wiki and add yours!
-
-See also
---------
-
-- [List of strategies](https://github.com/uzyn/opauth/wiki/List-of-strategies)
-- [Opauth configuration](https://github.com/uzyn/opauth/wiki/Opauth-configuration)
-  - [Guide to multiple configurations for a single strategy](https://github.com/uzyn/opauth/wiki/Opauth-configuration#wiki-multi)
-- [Auth response](https://github.com/uzyn/opauth/wiki/Auth-response)
-- [Opauth on PHP frameworks](https://github.com/uzyn/opauth/wiki/Opauth-on-PHP-frameworks)
-- [Strategy contribution guide](https://github.com/uzyn/opauth/wiki/Strategy-Contribution-Guide)
