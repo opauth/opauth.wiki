@@ -4,6 +4,41 @@ Opauth is a multi-provider authentication framework for PHP, inspired by [OmniAu
 
 **Current version:** 0.2.0
 
+Installation
+------------------
+There are 2 ways on how you can install Opauth on your PHP application.
+
+### i. Via Composer
+[Composer](http://getcomposer.org) is a dependency manager for PHP.
+
+To install Opauth core only, include `opauth/opauth` to your `composer.json`:
+```json
+{
+    "require":{
+        "opauth/opauth": "*"
+    }
+}
+```
+
+Opauth requires strategies to work.
+We suggest that you add these packages as well for Facebook, Google and/or Twitter authentication support.
+```json
+{
+    "require":{
+        "opauth/opauth": "*",
+        "opauth/facebook": "*",
+        "opauth/google": "*",
+        "opauth/twitter": "*"
+    }
+}
+```
+
+Run `php composer.phar install`
+
+
+
+
+
 See also
 --------
 
