@@ -4,7 +4,7 @@ Opauth is a multi-provider authentication framework for PHP, inspired by [OmniAu
 
 **Current version:** 0.2.0
 
-Installation
+<a name="Installation"></a>Installation
 ------------------
 Pick and choose your favorite installation method:
 
@@ -50,7 +50,7 @@ cd path_to_opauth/Strategy
 git clone git://github.com/uzyn/opauth-facebook.git Facebook
 ```
 
-*Note:* You can have `Strategy/` directory anywhere in your system. All you have to do is explicitly define `strategy_dir` in your Opauth configuration.
+*Note:* You can have `Strategy/` directory anywhere in your system. All you have to do is explicitly define `strategy_dir` in your [[Opauth configuration]].
 
 ###iii. As plugin on other PHP frameworks
 If you are using any of the following PHP frameworks, you can install Opauth as a plugin or extension. Follow the instructions at the respective packages:
@@ -59,3 +59,25 @@ If you are using any of the following PHP frameworks, you can install Opauth as 
  - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by [kahwee](https://github.com/kahwee))
 
 Made a plugin? Edit this wiki and add yours!
+
+<a name="Using-Opauth"></a>Using Opauth
+------------
+1. Load [[Opauth configuration]] as an array.  
+
+2. Instantiate Opauth by passing the configuration.
+```php
+<?php
+require 'path_to_opauth/Opauth.php';
+$Opauth = new Opauth( $config );
+```
+
+3. Direct all authentication traffic to the Opauth instance.  
+
+   You may want to use the included [`.htaccess`](https://github.com/uzyn/opauth/blob/master/example/.htaccess) in `example/` for this, or via Router in your PHP framework.  
+
+   Alternatively, you can explicitly pass in a `request_uri` in Opauth configuration to "simulate" a request.
+
+4. Implement callback to expect [[auth response]].  
+   Refer to [`example/callback.php`](https://github.com/uzyn/opauth/blob/master/example/callback.php) on how you should handle auth response. 
+
+All of the above are also implemented as an example in the `example/` directory for your reference.
