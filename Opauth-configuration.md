@@ -1,3 +1,16 @@
+Instantiation of Opauth class expects a configuration array as input.
+
+Configuration array
+-------------------
+* `$config = array(`
+
+  * `path` - Path where Opauth is accessed.  
+     Begins and ends with '/'  
+     eg. if Opauth is reached via http://example.org/auth/, path should be set to '/auth/'  
+     if Opauth is reached via http://auth.example.org/, path is '/'  
+     _Default value_: '/'
+   
+* `);`
 
 Samples
 --------
