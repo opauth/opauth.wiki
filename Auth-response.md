@@ -29,10 +29,14 @@ Auth response array format
 --------------
 Upon authentication error, Opauth sends the following auth response to `callback_url`.
 
-* `provider` (required) - The provider with which the user authenticated (e.g. 'Twitter' or 'Facebook')
-* `code` (required) - A short string or number representing the type of error encountered. Use provider's error code, if it is available, or make one up if it is not, eg. `access_token_error`.
-* `message` (optional) - A user-friendly error message, in English.
-* `raw` - Any raw data obtained before the error occurs, eg. returned data from provider.
+* `error` (required) - A wrapper of error response
+  * `provider` (required) - The provider with which the user authenticated (e.g. 'Twitter' or 'Facebook')
+  * `code` (required) - A short string or number representing the type of error encountered. Use provider's error code, if it is available, or make one up if it is not, eg. `access_token_error`.
+  * `message` (optional) - A user-friendly error message, in English.
+  * `raw` - Any raw data obtained before the error occurs, eg. returned data from provider.
+* `timestamp` - Time (in ISO 8601 format) when this error response was prepared. 
+
+Note that no `signature` is generated for error response.
 
 Credits
 -------
