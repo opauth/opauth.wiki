@@ -32,7 +32,7 @@ Upon authentication error, Opauth sends the following auth response to `callback
 * `error` (required) - A wrapper of error response
   * `provider` (required) - The provider with which the user authenticated (e.g. 'Twitter' or 'Facebook')
   * `code` (required) - A short string or number representing the type of error encountered. Use provider's error code, if it is available, or make one up if it is not, eg. `access_token_error`.
-  * `message` (optional) - A user-friendly error message, in English.
+  * `message` (optional) - Error message, in plain English, describing the error.
   * `raw` - Any raw data obtained before the error occurs, eg. returned data from provider.
 * `timestamp` - Time (in ISO 8601 format) when this error response was prepared. 
 
