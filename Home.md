@@ -41,7 +41,7 @@ Run `php composer.phar install`
 Download Opauth ([ZIP](https://github.com/uzyn/opauth/zipball/master)) and unzip it.
 
 Download additional [strategies](https://github.com/uzyn/opauth/wiki/List-of-strategies) and place them in directories at `path_to_opauth/Strategy`.  
-Remember to name the directory name as `Strategy`. For example, place [Facebook strategy](https://github.com/uzyn/opauth-facebook) files in `path_to_opauth/Strategy/Facebook` so that `FacebookStrategy.php` can be found at `path_to_opauth/Strategy/Facebook/FacebookStrategy.php`.
+Remember to name the directory name as the actual name of the strategy. For example, place [Facebook strategy](https://github.com/uzyn/opauth-facebook) files in `path_to_opauth/Strategy/Facebook` so that `FacebookStrategy.php` can be found at `path_to_opauth/Strategy/Facebook/FacebookStrategy.php`.
 
 If you prefer `git clone`, you can simply run the following without worrying about renaming:
 
