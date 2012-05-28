@@ -18,7 +18,7 @@ $valid = $Opauth->validate(
     sha1(print_r($response['auth'], true)), // Hash (sha1) $response['auth']
     $response['timestamp'],                 // Timestamp of auth response
     $response['signature'],                 // Signature of auth response
-    $reason                                 // Pass by reference: sets reason if validation fails
+    $reason            // Pass by reference: sets reason if validation fails
 );
 ```
 
