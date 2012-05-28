@@ -1,5 +1,7 @@
 Auth response is the PHP array resulted from successful authentication with Opauth.
 
+Auth response is usually received by a designated Opauth callback ([example](https://github.com/uzyn/opauth/blob/master/example/callback.php)) via **session**, **POST** or **GET**.
+
 Auth response array format
 ------
 * `auth` (required) - A wrapper of auth response
