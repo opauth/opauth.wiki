@@ -35,7 +35,7 @@ Opauth validates that:
 
 About signature of auth response
 --------------------------------
-Signature of auth response is generated using widely available `sha1()` of PHP, done through multiple iteraations with serialized auth response and timestamp as input and salted.
+Signature of auth response is generated using natively available `sha1()` of PHP, done through multiple iterations with serialized auth response and timestamp as input. Input is also salted for each iterations.
 
 The number of iterations is set as `security_iteration` at [[Opauth configuration]].  
 The salt value is set as `security_salt` at [[Opauth configuration]]
