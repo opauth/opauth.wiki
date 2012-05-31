@@ -9,4 +9,5 @@
 ### Extend Opauth
 
 - [Opauth on PHP frameworks](https://github.com/uzyn/opauth/wiki/Opauth-on-PHP-frameworks)
+  - [Guideline to authoring a plugin](https://github.com/uzyn/opauth/wiki/Opauth-on-PHP-frameworks#wiki-plugin-guideline)
 - [Strategy contribution guide](https://github.com/uzyn/opauth/wiki/Strategy-Contribution-Guide)
