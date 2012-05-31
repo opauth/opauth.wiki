@@ -20,7 +20,7 @@ Refer to the [example/ in Opauth](https://github.com/uzyn/opauth/tree/master/exa
 
 Or refer to the [[wiki|Home]] for more in-depth details.
 
-Guideline to authoring an Opauth plugin
+<a name="plugin-guideline"></a>Guideline to authoring an Opauth plugin
 ---------------------------------------
 This article acts as a quick & basic guideline on developing Opauth plugin for other frameworks, eg. CakePHP or WordPress.
 
