@@ -19,3 +19,32 @@ Using vanilla (plain) PHP?
 Refer to the [example/ in Opauth](https://github.com/uzyn/opauth/tree/master/example) on how you can implement Opauth on your vanilla PHP project.
 
 Or refer to the [[wiki|Home]] for more in-depth details.
+
+Guideline to authoring an Opauth plugin
+---------------------------------------
+This article acts as a quick & basic guideline on developing Opauth plugin for other frameworks, eg. CakePHP or WordPress.
+
+The points below are listed not in any sequential orders and only acts as recommendations. Refer to [CakePHP-Opauth](https://github.com/uzyn/cakephp-opauth) for reference when in doubt.
+
+0. Assuming you are developing a plugin for Bar Framework.
+
+1. Name your GitHub package `bar-opauth`.  
+   This ordering, along with Opauth strategy package naming convention, eg. `opauth-facebook`, shows where Opauth stands when being used together. For insance, `bar-opauth` and `opauth-facebook`, when combined together, makes `bar-opauth-facebook` and shows that Opauth is in the middle, interfacing between Bar Framework and Facebook authentication.
+
+2. Do not include Opauth package unless absolutely necessary. Submodule it.  
+   You can, then, make a zip package containing the submoduled Opauth core as an easy download for non-Git users.
+
+3. Do not include Opauth strategies.  
+   Include an obvious Strategy/ directory for users to place Opauth strategies.
+
+4. Your plugin should handle:
+   - Loading of Opauth configs, with proper paths set for your plugin.
+   - Instantiation of Opauth.
+   - Routing of traffic to Opauth.
+   - Handling of callback.  
+   - If possible, validate auth response at plugin level before passing it back to application.  
+   - Auth response to be passed back to application.
+
+5. Include instructions, typically a README, on how to install and use your plugin, especially on how to expect auth response.
+
+6. Announce your creation or your intention at [Opauth Google groups](https://groups.google.com/group/opauth).
