@@ -11,6 +11,7 @@ Requested plugins
 -----------------
 - WordPress
 - Drupal
+- Zend Framework
 
 Edit and add to this list to make a request.
 
