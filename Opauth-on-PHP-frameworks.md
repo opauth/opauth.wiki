@@ -12,6 +12,7 @@ Requested plugins
 - WordPress
 - Drupal
 - Zend Framework
+- Symfony2 Bundle
 
 Edit and add to this list to make a request.
 
