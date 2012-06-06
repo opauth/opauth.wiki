@@ -1,4 +1,3 @@
-
 Before writing your own Opauth strategy, you might want to check out the [[list of strategies]] to see if it is already created, or if the existing one fits your requirement.
 
 To start, you might want to refer to [Google strategy](https://github.com/uzyn/opauth-google) as a guide.
@@ -49,8 +48,8 @@ class FooStrategy extends OpauthStrategy{
 }
 ```
 
-3. Available properties
------------------------
+3. Helpers
+----------
 The following properties are inherited from OpauthStrategy and might be useful to your when developing your very own strategy.
 
 - `$strategy` (protected): Configurations and settings unique to a particular strategy  
@@ -58,6 +57,19 @@ The following properties are inherited from OpauthStrategy and might be useful t
 
 - `$env` (protected): Filtered environmental values from Opauth.  
   Configurations and environmental values for Opauth core are available here for reference only. Altering any values here will not alter the actual env values of Opauth core.
+
+Opauth also include a library of methods for making simple HTTP calls. The notable methods are:
+
+- `redirect()` - simple client-side redirect. 
+- `clientGet()` - client-side GET request
+- `clientPost()` - client-side POST request
+- `serverGet()` - server-side GET request
+- `serverPost()` - server-side POST request
+
+They are mainly wrappers of `file_get_contents()`. If you require more sophisticated HTTP requests, feel free to bundle your own HTTP library with your strategy.
+
+Refer to [Opauth Strategy API](http://uzyn.github.com/opauth-docs/classes/OpauthStrategy.html) for full documentation on these methods.
+
 
 4. Methods
 ----------
