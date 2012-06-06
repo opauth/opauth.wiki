@@ -66,7 +66,7 @@ Opauth also include a library of methods for making simple HTTP calls. The notab
 - `serverGet()` - server-side GET request
 - `serverPost()` - server-side POST request
 
-They are mainly wrappers of `file_get_contents()`. If you require more sophisticated HTTP requests, feel free to bundle your own HTTP library with your strategy.
+They are mainly wrappers of `file_get_contents()`. You are strongly encouraged to use them if possible to avoid introducing unnecessary requirements to your strategy. However, if you require more sophisticated HTTP requests, feel free to bundle your own HTTP library with your strategy.
 
 Refer to [Opauth Strategy API](http://uzyn.github.com/opauth-docs/classes/OpauthStrategy.html) for full documentation on these methods.
 
