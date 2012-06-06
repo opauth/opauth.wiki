@@ -1,9 +1,46 @@
-Provider-specific:
 
-- [Facebook](https://github.com/uzyn/opauth-facebook)
-- [Google](https://github.com/uzyn/opauth-google)
-- [Twitter](https://github.com/uzyn/opauth-twitter)
+Provider-specific:
+--------
+<table>
+<tr>
+	<th>Strategy</th>
+	<th>Maintained by</th>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
+		<a href="https://github.com/uzyn/opauth-facebook">Facebook</a></td>
+	<td>uzyn</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://google.com" alt="Google">&nbsp;&nbsp;
+		<a href="https://github.com/uzyn/opauth-google">Google</a></td>
+	<td>uzyn</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://instagram.com" alt="Instagram">&nbsp;&nbsp;
+		<a href="https://github.com/muhdazrain/opauth-instagram">Instagram</a></td>
+	<td>muhdazrain</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter">&nbsp;&nbsp;
+		<a href="https://github.com/uzyn/opauth-twitter">Twitter</a></td>
+	<td>uzyn</td>
+</tr>
+
+</table>
 
 Generic:
+-------
+- [OAuth](https://github.com/uzyn/opauth-oauth)  
+  This is a generic OAuth strategy intended as a helper for developers of Opauth strategies, especially those that are based on OAuth.
 
-- [OAuth](https://github.com/uzyn/opauth-oauth)
+Requested strategies:
+-----------
+- Foursquare
+- Linkedin
+
+Can't find a strategy? Edit this wiki and make a request.
+
+See also
+--------
+[[Strategy contribution guide]] - guide on how to make an Opauth strategy
