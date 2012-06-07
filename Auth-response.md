@@ -10,7 +10,7 @@ Auth response array format
 
     * `uid` (required) - An identifier unique to the given provider, such as a Twitter user ID.
 
-    * `info` (required) - A hash containing information about the user
+    * `info` (required) - An array containing information about the user
 
         * `name` (required) - The best display name known to the strategy. Usually a concatenation of first and last name, but may also be an arbitrary designator or nickname for some strategies
 
