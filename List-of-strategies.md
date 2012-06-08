@@ -1,4 +1,3 @@
-
 Provider-specific:
 --------
 <table>
@@ -20,6 +19,11 @@ Provider-specific:
 	<td><img src="http://g.etfv.co/http://instagram.com" alt="Instagram">&nbsp;&nbsp;
 		<a href="https://github.com/muhdazrain/opauth-instagram">Instagram</a></td>
 	<td>muhdazrain</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://openid.net" alt="OpenID">&nbsp;&nbsp;
+		<a href="https://github.com/uzyn/opauth-openid">OpenID</a></td>
+	<td>uzyn</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter">&nbsp;&nbsp;
