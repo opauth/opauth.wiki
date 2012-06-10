@@ -37,7 +37,7 @@ The points below are listed not in any sequential orders and only acts as recomm
    You can, then, make a zip package containing the submoduled Opauth core as an easy download for non-Git users.
 
 3. Do not include Opauth strategies.  
-   Include an _obvious_ `Strategy/` directory for users to place Opauth strategies.
+   If feasible, include an _obvious_ `Strategy/` directory for users to place Opauth strategies.
 
 4. Your plugin should handle:
    - Loading of Opauth configs, with proper paths set for your plugin.
