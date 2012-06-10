@@ -2,7 +2,7 @@
 
 Opauth is a multi-provider authentication framework for PHP.
 
-**Current version:** 0.3.0
+**Current version:** 0.4.0
 
 <a name="Installation"></a>Installation
 ------------------
