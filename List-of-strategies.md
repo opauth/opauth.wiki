@@ -51,6 +51,7 @@ Generic:
 Requested strategies:
 -----------
 - Foursquare
+- LDAP
 
 Can't find a strategy? Edit this wiki and make a request.
 
