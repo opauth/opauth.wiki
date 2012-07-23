@@ -11,6 +11,11 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://github.com" alt="GitHub">&nbsp;&nbsp;
+		<a href="https://github.com/uzyn/opauth-github">GitHub</a></td>
+	<td>uzyn</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://google.com" alt="Google">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-google">Google</a></td>
 	<td>uzyn</td>
