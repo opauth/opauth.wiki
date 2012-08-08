@@ -32,7 +32,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://live.com" alt="Live Connect">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-live">(Windows) Live Connect</a></td>
+		<a href="https://github.com/uzyn/opauth-live">(Windows) Live</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
