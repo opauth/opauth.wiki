@@ -62,6 +62,7 @@ Requested strategies:
 -----------
 - Foursquare
 - LDAP
+- Mozilla Persona
 
 Can't find a strategy? Edit this wiki and make a request.
 
