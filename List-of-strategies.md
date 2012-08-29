@@ -70,7 +70,6 @@ Generic:
 
 Requested strategies:
 -----------
-- Foursquare
 - LDAP
 - Mozilla Persona
 
