@@ -26,7 +26,7 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://google.com" alt="Google">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://google.com" alt="Google" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-google">Google</a></td>
 	<td>uzyn</td>
 </tr>
