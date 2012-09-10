@@ -10,6 +10,7 @@ Available Opauth plugins
 
 Requested plugins
 -----------------
+- Prestashop
 - WordPress
 - Drupal
 - Zend Framework
