@@ -72,6 +72,7 @@ Requested strategies:
 -----------
 - LDAP
 - Mozilla Persona
+- PayPal
 
 Can't find a strategy? Edit this wiki and make a request.
 
