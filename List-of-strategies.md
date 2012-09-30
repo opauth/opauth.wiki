@@ -6,6 +6,11 @@ Provider-specific:
 	<th>Maintained by</th>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/fancyguy/opauth-bitbucket">Bitbucket</a></td>
+	<td>slbmeh</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-facebook">Facebook</a></td>
 	<td>uzyn</td>
