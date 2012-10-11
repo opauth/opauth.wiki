@@ -75,7 +75,8 @@ Generic:
 
 Requested strategies:
 -----------
-- LDAP
+- CAS
+- LDAP/S
 - Mozilla Persona
 - PayPal
 - Disqus
