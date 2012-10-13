@@ -77,6 +77,7 @@ Requested strategies:
 -----------
 - CAS
 - LDAP/S
+- Sina Weibo
 - Mozilla Persona
 - PayPal
 - Disqus
