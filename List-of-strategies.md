@@ -77,7 +77,7 @@ Requested strategies:
 -----------
 - CAS
 - LDAP/S
-- Sina Weibo
+- Sina Weibo -> https://github.com/dgrabla/opauth-sina
 - Mozilla Persona
 - PayPal
 - Disqus
