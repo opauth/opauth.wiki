@@ -83,10 +83,10 @@ For the purpose of illustration, let's assume that you have 2 separate [Facebook
 
 Firstly, you will only need to have a single installation of Facebook strategy.
 
-Next, explicitly set `opauth_strategy` and `opauth_url_name` for one or both of the configurations.
+Next, explicitly set `strategy_class` and `strategy_url_name` for one or both of the configurations.
 
-`opauth_strategy` tells Opauth which Strategy to use;  
-`opauth_url_name` tells Opauth the URL that points to each of them
+`strategy_class` tells Opauth which Strategy to use;  
+`strategy_url_name` tells Opauth the URL that points to each of them
 
 For this case, your `Strategy` configuration may look like:
 
@@ -103,8 +103,8 @@ For this case, your `Strategy` configuration may look like:
   'app_secret' => '2c7ccb6ca6c763e211fda2f5372feac2',
 	
   // Explicitly set these
-  'opauth_strategy' => 'Facebook',     // Opauth Strategy to use
-  'opauth_url_name' => 'second-app'    // URL-friendly name
+  'strategy_class' => 'Facebook',     // Opauth Strategy to use
+  'strategy_url_name' => 'second-app'    // URL-friendly name
 )
 ```
 
