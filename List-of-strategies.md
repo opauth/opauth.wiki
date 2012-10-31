@@ -56,6 +56,11 @@ Provider-specific:
 	<td>ritou</td>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://weibo.com" alt="Sina Weibo" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/dgrabla/opauth-sinaweibo">Sina Weibo (新浪微博)</a></td>
+	<td>dgrabla</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://openid.net" alt="OpenID">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-openid">OpenID</a></td>
 	<td>uzyn</td>
@@ -77,7 +82,6 @@ Requested strategies:
 -----------
 - CAS
 - LDAP/S
-- Sina Weibo -> https://github.com/dgrabla/opauth-sina
 - Mozilla Persona
 - PayPal
 - Disqus
