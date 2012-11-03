@@ -7,8 +7,18 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/fancyguy/opauth-bitbucket">Bitbucket</a></td>
-	<td>slbmeh</td>
+		<a href="http://github.com/arbales/opauth-do">Bitbucket</a></td>
+	<td>arbales</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://disqus.com" alt="Disqus" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/rasa/opauth-disqus">Disqus</a></td>
+	<td>rasa</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://do.com" alt="Do" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/fancyguy/opauth-do">Do</a></td>
+	<td>fancyguy</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
@@ -56,14 +66,19 @@ Provider-specific:
 	<td>ritou</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://weibo.com" alt="Sina Weibo" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/dgrabla/opauth-sinaweibo">Sina Weibo (新浪微博)</a></td>
-	<td>dgrabla</td>
-</tr>
-<tr>
 	<td><img src="http://g.etfv.co/http://openid.net" alt="OpenID">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-openid">OpenID</a></td>
 	<td>uzyn</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://paypal.com" alt="PayPal">&nbsp;&nbsp;
+		<a href="https://github.com/24hours/opauth-paypal">PayPal</a></td>
+	<td>24hours</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://weibo.com" alt="Sina Weibo" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/dgrabla/opauth-sinaweibo">Sina Weibo (新浪微博)</a></td>
+	<td>dgrabla</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter">&nbsp;&nbsp;
@@ -83,8 +98,6 @@ Requested strategies:
 - CAS
 - LDAP/S
 - Mozilla Persona
-- PayPal
-- Disqus
 
 Can't find a strategy? Edit this wiki and make a request.
 
