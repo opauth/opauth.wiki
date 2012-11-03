@@ -7,8 +7,8 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
-		<a href="http://github.com/arbales/opauth-bitbucket">Bitbucket</a></td>
-	<td>arbales</td>
+		<a href="http://github.com/fancyguy/opauth-bitbucket">Bitbucket</a></td>
+	<td>fancyguy</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://disqus.com" alt="Disqus" width="16">&nbsp;&nbsp;
@@ -17,8 +17,8 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://do.com" alt="Do" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/fancyguy/opauth-do">Do</a></td>
-	<td>fancyguy</td>
+		<a href="https://github.com/arbales/opauth-do">Do</a></td>
+	<td>arbales</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
