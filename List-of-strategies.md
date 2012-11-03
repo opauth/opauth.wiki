@@ -7,7 +7,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
-		<a href="http://github.com/arbales/opauth-do">Bitbucket</a></td>
+		<a href="http://github.com/arbales/opauth-bitbucket">Bitbucket</a></td>
 	<td>arbales</td>
 </tr>
 <tr>
