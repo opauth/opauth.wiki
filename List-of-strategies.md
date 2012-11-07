@@ -85,6 +85,12 @@ Provider-specific:
 		<a href="https://github.com/uzyn/opauth-twitter">Twitter</a></td>
 	<td>uzyn</td>
 </tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://vk.com" alt="VK">&nbsp;&nbsp;
+<a href="https://github.com/dgrabla/opauth-vkontakte">VK</a></td>
+	<td>dgrabla</td>
+</tr>
+
 
 </table>
 
