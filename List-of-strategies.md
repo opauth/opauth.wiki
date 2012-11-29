@@ -104,6 +104,7 @@ Requested strategies:
 - CAS
 - LDAP/S
 - Mozilla Persona
+- Cosm
 
 Can't find a strategy? Edit this wiki and make a request.
 
