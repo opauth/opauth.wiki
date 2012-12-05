@@ -36,7 +36,7 @@ The points below are listed not in any sequential orders and only acts as recomm
 1. Name your GitHub package `bar-opauth`.  
    This ordering, along with Opauth strategy package naming convention, eg. `opauth-facebook`, shows where Opauth stands when being used together. For insance, `bar-opauth` and `opauth-facebook`, when combined together, makes `bar-opauth-facebook` and shows that Opauth is in the middle, interfacing between Bar Framework and Facebook authentication.
 
-2. Do not include Opauth package unless absolutely necessary. Submodule it.  
+2. Do not include Opauth package unless absolutely necessary. Submodule it, or even better, [include it via Composer](https://packagist.org/packages/opauth/opauth).  
    You can, then, make a zip package containing the submoduled Opauth core as an easy download for non-Git users.
 
 3. Do not include Opauth strategies.  
