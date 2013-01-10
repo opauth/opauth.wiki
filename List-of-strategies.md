@@ -81,17 +81,17 @@ Provider-specific:
 	<td>dgrabla</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-twitter">Twitter</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://vk.com" alt="VK">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://vk.com" alt="VK" width="16">&nbsp;&nbsp;
 <a href="https://github.com/dgrabla/opauth-vkontakte">VK</a></td>
 	<td>dgrabla</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://yahoo.co.jp" alt="Yahoo! Japan">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://developer.yahoo.co.jp" alt="Yahoo! Japan" width="16">&nbsp;&nbsp;
 <a href="https://github.com/ritou/opauth-yahoojp">Yahoo! Japan (YConnect)</a></td>
 	<td>ritou</td>
 </tr>
