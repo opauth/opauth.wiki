@@ -87,7 +87,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://vk.com" alt="VK" width="16">&nbsp;&nbsp;
-<a href="https://github.com/dgrabla/opauth-vkontakte">VK</a></td>
+<a href="https://github.com/dgrabla/opauth-vkontakte">VKontakte</a></td>
 	<td>dgrabla</td>
 </tr>
 <tr>
