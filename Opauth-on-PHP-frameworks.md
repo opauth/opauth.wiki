@@ -8,7 +8,7 @@ Available Opauth plugins
 - [FuelPHP](https://github.com/andreoav/fuel-opauth) (maintained by [andreoav](https://github.com/andreoav/))
 - [Silex](https://github.com/icehero/silex-opauth) (maintained by [icehero](https://github.com/icehero/))
 - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by [kahwee](https://github.com/kahwee))
-- [PrestaShop] (https://github.com/aPlancon69/PrestaShop-Opauth) (maintained by [aPlancon69] (https://github.com/aPlancon69))
+- [PrestaShop] (https://github.com/Onasusweb/PrestaShop-Opauth) (maintained by [Onasusweb] (https://github.com/Onasusweb))
 
 Requested plugins
 -----------------
