@@ -90,7 +90,11 @@ Provider-specific:
 <a href="https://github.com/dgrabla/opauth-vkontakte">VK</a></td>
 	<td>dgrabla</td>
 </tr>
-
+<tr>
+	<td><img src="http://g.etfv.co/http://yahoo.co.jp" alt="Yahoo! Japan">&nbsp;&nbsp;
+<a href="https://github.com/ritou/opauth-yahoojp">Yahoo! Japan (YConnect)</a></td>
+	<td>ritou</td>
+</tr>
 
 </table>
 
