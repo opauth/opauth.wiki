@@ -22,7 +22,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-facebook">Facebook</a></td>
+		<a href="https://github.com/uzyn/opauth-facebook"><strong>Facebook</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
@@ -36,13 +36,13 @@ Provider-specific:
 	<td>pocket7878</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://github.com" alt="GitHub">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://github.com" alt="GitHub" width="16" height="16">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-github">GitHub</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://google.com" alt="Google" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-google">Google</a></td>
+		<a href="https://github.com/uzyn/opauth-google"><strong>Google</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
@@ -82,7 +82,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-twitter">Twitter</a></td>
+		<a href="https://github.com/uzyn/opauth-twitter"><strong>Twitter</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
