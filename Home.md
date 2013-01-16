@@ -60,7 +60,7 @@ If you are using any of the following PHP frameworks, you can install Opauth as 
 - [CodeIgniter](https://github.com/mcatm/Opauth-Plugin-for-Codeigniter) (maintained by [mcatm](https://github.com/mcatm))
 - [FuelPHP](https://github.com/andreoav/fuel-opauth) (maintained by [andreoav](https://github.com/andreoav/))
 - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by [kahwee](https://github.com/kahwee))
-- [Laravel] (https://github.com/FakeHeal/opauth-laravel) (maintained by [fakeheal]) (https://github.com/FakeHeal)
+- [Laravel] (https://github.com/FakeHeal/opauth-laravel) (maintained by [fakeheal](https://github.com/FakeHeal)
 
 Made a plugin? Edit this wiki and add yours!
 
