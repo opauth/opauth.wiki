@@ -109,6 +109,7 @@ Requested strategies:
 - LDAP/S
 - Mozilla Persona
 - Cosm
+- Yahoo
 
 Can't find a strategy? Edit this wiki and make a request.
 
