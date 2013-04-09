@@ -21,6 +21,12 @@ Provider-specific:
 	<td>arbales</td>
 </tr>
 <tr>
+	<td><img src="http://evernote.com/media/img/evernote_icon.png" alt="Evernote" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/evernote/opauth-evernote">Evernote</a>
+        </td>
+	<td><strong>evernote</strong> <em>(official)</em></td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-facebook"><strong>Facebook</strong></a></td>
 	<td>uzyn</td>
