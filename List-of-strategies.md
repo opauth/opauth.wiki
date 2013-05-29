@@ -121,6 +121,7 @@ Requested strategies:
 - Mozilla Persona
 - Cosm
 - Yahoo
+- Amazon (http://login.amazon.com/)
 
 Can't find a strategy? Edit this wiki and make a request.
 
