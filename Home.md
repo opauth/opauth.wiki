@@ -1,8 +1,10 @@
-![Opauth logo](https://github.com/uzyn/opauth.org/raw/master/images/opauth-logo-300px-transparent.png)
+![Opauth logo](https://github.com/opauth/opauth.org/raw/master/images/opauth-logo-300px-transparent.png)
 
 Opauth is a multi-provider authentication framework for PHP.
 
 **Current version:** 0.4.3
+
+[1.0 Alpha docs](https://github.com/opauth/opauth/wiki/version-1.0)
 
 <a name="Installation"></a>Installation
 ------------------
@@ -38,16 +40,16 @@ Run `php composer.phar install`
 
 ###ii. Manual download
 
-Download Opauth ([ZIP](https://github.com/uzyn/opauth/zipball/master)) and unzip it.
+Download Opauth ([ZIP](https://github.com/opauth/opauth/zipball/master)) and unzip it.
 
-Download additional [strategies](https://github.com/uzyn/opauth/wiki/List-of-strategies) and place them in directories at `path_to_opauth/Strategy`.  
-Remember to name the directory name as the actual name of the strategy. For example, place [Facebook strategy](https://github.com/uzyn/opauth-facebook) files in `path_to_opauth/Strategy/Facebook` so that `FacebookStrategy.php` can be found at `path_to_opauth/Strategy/Facebook/FacebookStrategy.php`.
+Download additional [strategies](https://github.com/opauth/opauth/wiki/List-of-strategies) and place them in directories at `path_to_opauth/Strategy`.  
+Remember to name the directory name as the actual name of the strategy. For example, place [Facebook strategy](https://github.com/opauth/facebook) files in `path_to_opauth/Strategy/Facebook` so that `FacebookStrategy.php` can be found at `path_to_opauth/Strategy/Facebook/FacebookStrategy.php`.
 
 If you prefer `git clone`, you can simply run the following without worrying about renaming:
 
 ```bash
 cd path_to_opauth/Strategy
-git clone git://github.com/uzyn/opauth-facebook.git Facebook
+git clone git://github.com/opauth/facebook.git Facebook
 ```
 
 *Note:* You can have `Strategy/` directory anywhere in your system. All you have to do is explicitly define `strategy_dir` in your [[Opauth configuration]].
@@ -80,11 +82,11 @@ $Opauth = new Opauth( $config );
 
 3. Direct all authentication traffic to the Opauth instance.  
 
-   You may want to use the included [`.htaccess`](https://github.com/uzyn/opauth/blob/master/example/.htaccess) in `example/` for this, or via Router in your PHP framework.  
+   You may want to use the included [`.htaccess`](https://github.com/opauth/opauth/blob/master/example/.htaccess) in `example/` for this, or via Router in your PHP framework.  
 
    Alternatively, you can explicitly pass in a `request_uri` in Opauth configuration to "simulate" a request.
 
 4. Implement callback to expect [[auth response]].  
-   Refer to [`example/callback.php`](https://github.com/uzyn/opauth/blob/master/example/callback.php) on how you should handle auth response. 
+   Refer to [`example/callback.php`](https://github.com/opauth/opauth/blob/master/example/callback.php) on how you should handle auth response. 
 
 All of the above are also implemented as an example in the `example/` directory for your reference.
