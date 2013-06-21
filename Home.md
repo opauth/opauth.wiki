@@ -1,4 +1,4 @@
-![Opauth logo](https://github.com/opauth/opauth.org/raw/master/images/opauth-logo-300px-transparent.png)
+![Opauth logo](https://raw.github.com/uzyn/opauth.org/master/images/opauth-logo-300px-transparent.png)
 
 Opauth is a multi-provider authentication framework for PHP.
 
