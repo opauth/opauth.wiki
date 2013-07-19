@@ -6,6 +6,11 @@ Provider-specific:
 	<th>Maintained by</th>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://behance.net" alt="Behance" width="16">&nbsp;&nbsp;
+		<a href="http://github.com/markusbegiebing/opauth-behance">Behance</a></td>
+	<td>markusbegiebing</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
 		<a href="http://github.com/fancyguy/opauth-bitbucket">Bitbucket</a></td>
 	<td>fancyguy</td>
