@@ -127,6 +127,8 @@ Requested strategies:
 - Cosm
 - Yahoo
 - Amazon (http://login.amazon.com/)
+- Youtube
+- Tumblr
 
 Can't find a strategy? Edit this wiki and make a request.
 
