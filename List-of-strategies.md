@@ -67,7 +67,7 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://live.com" alt="Live Connect">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://live.com" alt="Live Connect" width="16"/>&nbsp;&nbsp;
 		<a href="https://github.com/uzyn/opauth-live">(Windows) Live</a></td>
 	<td>uzyn</td>
 </tr>
@@ -82,7 +82,7 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://paypal.com" alt="PayPal">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://paypal.com" alt="PayPal" width="16"/>&nbsp;&nbsp;
 		<a href="https://github.com/rasa/opauth-paypal">PayPal</a></td>
 	<td>rasa</td>
 </tr>
