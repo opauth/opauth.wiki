@@ -83,8 +83,8 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://paypal.com" alt="PayPal">&nbsp;&nbsp;
-		<a href="https://github.com/24hours/opauth-paypal">PayPal</a></td>
-	<td>24hours</td>
+		<a href="https://github.com/rasa/opauth-paypal">PayPal</a></td>
+	<td>rasa</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://weibo.com" alt="Sina Weibo" width="16">&nbsp;&nbsp;
