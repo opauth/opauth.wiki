@@ -11,6 +11,7 @@ Available Opauth plugins
 - [Silex](https://github.com/icehero/silex-opauth) (maintained by [icehero](https://github.com/icehero/))
 - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by [kahwee](https://github.com/kahwee))
 - [Zend Framework 2](https://github.com/lorenzoferrarajr/LfjOpauth) (maintained by [lorenzoferrarajr](https://github.com/lorenzoferrarajr))
+- [Kohana 3.3.x](https://github.com/Bodom78/kohana-kopauth) (maintained by [Bodom78](https://github.com/Bodom78))
 
 Requested plugins
 -----------------
