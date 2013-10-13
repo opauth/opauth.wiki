@@ -66,6 +66,7 @@ If you are using any of the following PHP frameworks, you can install Opauth as 
 - [Silex](https://github.com/icehero/silex-opauth) (maintained by [icehero](https://github.com/icehero/))
 - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by [kahwee](https://github.com/kahwee))
 - [Zend Framework 2](https://github.com/lorenzoferrarajr/LfjOpauth) (maintained by [lorenzoferrarajr](https://github.com/lorenzoferrarajr))
+- [TYPO3 Flow](https://github.com/hfrahmann/TYPO3.Opauth) (maintained by [hfrahmann](https://github.com/hfrahmann))
 
 Made a plugin? Edit this wiki and add yours!
 
