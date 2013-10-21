@@ -134,7 +134,7 @@ $this->errorCallback($error);
 -------
 That is basically it.
 
-If you feel like sharing your newly created strategy, let us know at [Opauth's Google Groups](groups.google.com/group/opauth).
+If you feel like sharing your newly created strategy, let us know at [Opauth's Google Groups](http://groups.google.com/group/opauth).
 
 ###Composer (optional)
 If your strategy is Composer-compatible, feel free to submit it to [Packagist](http://packagist.org/) and name it `opauth/foo` for FooStrategy.
