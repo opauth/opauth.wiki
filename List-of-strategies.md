@@ -33,7 +33,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-facebook"><strong>Facebook</strong></a></td>
+		<a href="https://github.com/opauth/facebook"><strong>Facebook</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
@@ -48,12 +48,12 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://github.com" alt="GitHub" width="16" height="16">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-github">GitHub</a></td>
+		<a href="https://github.com/opauth/github">GitHub</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://google.com" alt="Google" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-google"><strong>Google</strong></a></td>
+		<a href="https://github.com/opauth/google"><strong>Google</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
@@ -63,12 +63,12 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://linkedin.com" alt="LinkedIn">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-linkedin">LinkedIn</a></td>
+		<a href="https://github.com/opauth/linkedin">LinkedIn</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://live.com" alt="Live Connect" width="16"/>&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-live">(Windows) Live</a></td>
+		<a href="https://github.com/opauth/live">(Windows) Live</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
@@ -78,7 +78,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://openid.net" alt="OpenID">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-openid">OpenID</a></td>
+		<a href="https://github.com/opauth/openid">OpenID</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
@@ -93,7 +93,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/uzyn/opauth-twitter"><strong>Twitter</strong></a></td>
+		<a href="https://github.com/opauth/twitter"><strong>Twitter</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
