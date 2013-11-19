@@ -16,6 +16,11 @@ Provider-specific:
 	<td>fancyguy</td>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://bitly.com" alt="Bitly" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/jelled/opauth-bitly">Bitly</a></td>
+	<td>jelled</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://disqus.com" alt="Disqus" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/rasa/opauth-disqus">Disqus</a></td>
 	<td>rasa</td>
@@ -90,6 +95,11 @@ Provider-specific:
 	<td><img src="http://g.etfv.co/http://weibo.com" alt="Sina Weibo" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/dgrabla/opauth-sinaweibo">Sina Weibo (新浪微博)</a></td>
 	<td>dgrabla</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://tumblr.com" alt="Tumblr" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/jelled/opauth-tumblr">Tumblr</a></td>
+	<td>jelled</td>
 </tr>
 <tr>
 	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter" width="16">&nbsp;&nbsp;
