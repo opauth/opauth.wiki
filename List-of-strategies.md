@@ -121,6 +121,11 @@ Provider-specific:
 <a href="https://github.com/ritou/opauth-yahoojp">Yahoo! Japan (YConnect)</a></td>
 	<td>ritou</td>
 </tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://www.basecamp.com" alt="Basecamp" width="16">&nbsp;&nbsp;
+<a href="https://github.com/t1mmen/opauth-basecamp">Basecamp (37 signals)</a></td>
+	<td>t1mmen</td>
+</tr>
 
 </table>
 
