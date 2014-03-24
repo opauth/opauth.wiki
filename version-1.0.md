@@ -66,7 +66,7 @@ NB. Make sure you have already required the composer autoload.php
 2. Instantiate Opauth by passing the configuration.()
 ```php
 <?php
-$Opauth = new Opauth\Opauth($config);
+$Opauth = new Opauth\Opauth\Opauth($config);
 $data = $Opauth->run();
 ```
 
