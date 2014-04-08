@@ -6,6 +6,11 @@ Provider-specific:
 	<th>Maintained by</th>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://www.basecamp.com" alt="Basecamp" width="16">&nbsp;&nbsp;
+<a href="https://github.com/t1mmen/opauth-basecamp">Basecamp (37 signals)</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://behance.net" alt="Behance" width="16">&nbsp;&nbsp;
 		<a href="http://github.com/markusbegiebing/opauth-behance">Behance</a></td>
 	<td>markusbegiebing</td>
@@ -122,9 +127,9 @@ Provider-specific:
 	<td>ritou</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://www.basecamp.com" alt="Basecamp" width="16">&nbsp;&nbsp;
-<a href="https://github.com/t1mmen/opauth-basecamp">Basecamp (37 signals)</a></td>
-	<td>t1mmen</td>
+	<td><img src="http://www.linksalpha.com/images/yammer_icon.png" alt="Yammer" width="16">&nbsp;&nbsp;
+<a href="https://github.com/andrej-griniuk/opauth-yammer">Yammer</a></td>
+	<td>andrej-griniuk</td>
 </tr>
 
 </table>
@@ -143,7 +148,6 @@ Requested strategies:
 - Yahoo
 - Amazon (http://login.amazon.com/)
 - Youtube
-- Tumblr
 
 Can't find a strategy? Edit this wiki and make a request.
 
