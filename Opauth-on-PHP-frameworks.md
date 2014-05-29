@@ -12,6 +12,8 @@ Available Opauth plugins
 - [Yii Framework](https://github.com/kahwee/yii-opauth) (maintained by [kahwee](https://github.com/kahwee))
 - [Zend Framework 2](https://github.com/lorenzoferrarajr/LfjOpauth) (maintained by [lorenzoferrarajr](https://github.com/lorenzoferrarajr))
 - [Kohana 3.3.x](https://github.com/Bodom78/kohana-kopauth) (maintained by [Bodom78](https://github.com/Bodom78))
+- [Symfony2](https://github.com/damianociarla/DCSOpauthBundle) (maintained by [damianociarla](https://github.com/damianociarla))
+- [Symfony2 integration with FOSUserBundle](https://github.com/damianociarla/DCSOpauthFOSUBBundle) (maintained by [damianociarla](https://github.com/damianociarla))
 
 Requested plugins
 -----------------
