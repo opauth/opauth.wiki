@@ -68,6 +68,7 @@ If you are using any of the following PHP frameworks, you can install Opauth as 
 - [Zend Framework 2](https://github.com/lorenzoferrarajr/LfjOpauth) (maintained by [lorenzoferrarajr](https://github.com/lorenzoferrarajr))
 - [TYPO3 Flow](https://github.com/hfrahmann/Hfrahmann.Opauth) (maintained by [hfrahmann](https://github.com/hfrahmann))
 - [Symfony2](https://github.com/damianociarla/DCSOpauthBundle) (maintained by [damianociarla](https://github.com/damianociarla))
+- [Symfony2 integration with FOSUserBundle](https://github.com/damianociarla/DCSOpauthFOSUBBundle) (maintained by [damianociarla](https://github.com/damianociarla))
 
 Made a plugin? Edit this wiki and add yours!
 
