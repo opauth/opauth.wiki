@@ -26,6 +26,11 @@ Provider-specific:
 	<td>jelled</td>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://www.campaignmonitor.com" alt="CampaignMonitor" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-campaignmonitor">CampaignMonitor</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://disqus.com" alt="Disqus" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/rasa/opauth-disqus">Disqus</a></td>
 	<td>rasa</td>
