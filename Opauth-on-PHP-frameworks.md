@@ -21,6 +21,7 @@ Requested plugins
 - Drupal
 - Zend Framework
 - Symfony2 Bundle
+- Slim Framework
 
 Edit and add to this list to make a request.
 
