@@ -137,6 +137,12 @@ Provider-specific:
 	<td>andrej-griniuk</td>
 </tr>
 
+<tr>
+	<td><img src="http://techmeetups.com/wp-content/uploads/2014/01/rVkgnHQBpS.jpg" alt="ResourceGuru" width="16">&nbsp;&nbsp;
+<a href="https://github.com/wsl/opauth-resourceguru">ResourceGuru</a></td>
+	<td>Wessel Louwris</td>
+</tr>
+
 </table>
 
 Generic:
