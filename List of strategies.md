@@ -107,6 +107,11 @@ Provider-specific:
 	<td>dgrabla</td>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://strava.com" alt="Strava" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/cslweb/opauth-strava">Strava</a></td>
+	<td>csl-web</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://tumblr.com" alt="Tumblr" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/jelled/opauth-tumblr">Tumblr</a></td>
 	<td>jelled</td>
