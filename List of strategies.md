@@ -165,6 +165,7 @@ Requested strategies:
 - Amazon (http://login.amazon.com/)
 - Youtube
 - Goodreads
+- Edmodo
 
 Can't find a strategy? Edit this wiki and make a request.
 
