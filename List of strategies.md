@@ -72,7 +72,12 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://instagram.com" alt="Instagram">&nbsp;&nbsp;
+	<td><img src="http://g.etfv.co/http://getharvest.com" alt="Harvest" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-harvest">Harvest</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
+	<td><img src="http://g.etfv.co/http://instagram.com" alt="Instagram" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/muhdazrain/opauth-instagram">Instagram</a></td>
 	<td>muhdazrain</td>
 </tr>
