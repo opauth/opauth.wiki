@@ -41,6 +41,11 @@ Provider-specific:
 	<td>arbales</td>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://dropbox.com" alt="Dropbox" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-dropbox">Dropbox</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="http://evernote.com/media/img/evernote_icon.png" alt="Evernote" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/evernote/opauth-evernote">Evernote</a>
         </td>
