@@ -176,6 +176,7 @@ Requested strategies:
 - Youtube
 - Goodreads
 - Edmodo
+- AOL
 
 Can't find a strategy? Edit this wiki and make a request.
 
