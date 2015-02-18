@@ -22,6 +22,7 @@ Requested plugins
 - Zend Framework
 - Symfony2 Bundle
 - Slim Framework
+- Phalcon
 
 Edit and add to this list to make a request.
 
