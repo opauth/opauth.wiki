@@ -6,42 +6,42 @@ Provider-specific:
 	<th>Maintained by</th>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://www.basecamp.com" alt="Basecamp" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://www.basecamp.com" alt="Basecamp" width="16">&nbsp;&nbsp;
 <a href="https://github.com/t1mmen/opauth-basecamp">Basecamp (37 signals)</a></td>
 	<td>t1mmen</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://behance.net" alt="Behance" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://behance.net" alt="Behance" width="16">&nbsp;&nbsp;
 		<a href="http://github.com/markusbegiebing/opauth-behance">Behance</a></td>
 	<td>markusbegiebing</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
 		<a href="http://github.com/fancyguy/opauth-bitbucket">Bitbucket</a></td>
 	<td>fancyguy</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://bitly.com" alt="Bitly" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://bitly.com" alt="Bitly" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/jelled/opauth-bitly">Bitly</a></td>
 	<td>jelled</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://www.campaignmonitor.com" alt="CampaignMonitor" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://www.campaignmonitor.com" alt="CampaignMonitor" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/t1mmen/opauth-campaignmonitor">CampaignMonitor</a></td>
 	<td>t1mmen</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://disqus.com" alt="Disqus" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://disqus.com" alt="Disqus" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/rasa/opauth-disqus">Disqus</a></td>
 	<td>rasa</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://do.com" alt="Do" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://do.com" alt="Do" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/arbales/opauth-do">Do</a></td>
 	<td>arbales</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://dropbox.com" alt="Dropbox" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://dropbox.com" alt="Dropbox" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/t1mmen/opauth-dropbox">Dropbox</a></td>
 	<td>t1mmen</td>
 </tr>
@@ -52,102 +52,102 @@ Provider-specific:
 	<td><strong>evernote</strong> <em>(official)</em></td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://facebook.com" alt="Facebook">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://facebook.com" alt="Facebook">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/facebook"><strong>Facebook</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://www.flickr.com" alt="Flickr">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://www.flickr.com" alt="Flickr">&nbsp;&nbsp;
 		<a href="https://github.com/pocket7878/opauth-flickr">Flickr</a></td>
 	<td>pocket7878</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://www.foursquare.com" alt="Foursquare" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://www.foursquare.com" alt="Foursquare" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/pocket7878/opauth-foursquare">Foursquare</a></td>
 	<td>pocket7878</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://github.com" alt="GitHub" width="16" height="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://github.com" alt="GitHub" width="16" height="16">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/github">GitHub</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://google.com" alt="Google" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://google.com" alt="Google" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/google"><strong>Google</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://getharvest.com" alt="Harvest" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://getharvest.com" alt="Harvest" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/t1mmen/opauth-harvest">Harvest</a></td>
 	<td>t1mmen</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://instagram.com" alt="Instagram" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://instagram.com" alt="Instagram" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/muhdazrain/opauth-instagram">Instagram</a></td>
 	<td>muhdazrain</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://linkedin.com" alt="LinkedIn">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://linkedin.com" alt="LinkedIn">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/linkedin">LinkedIn</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://live.com" alt="Live Connect" width="16"/>&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://live.com" alt="Live Connect" width="16"/>&nbsp;&nbsp;
 		<a href="https://github.com/opauth/live">(Windows) Live</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://mixi.co.jp" alt="mixi">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://mixi.co.jp" alt="mixi">&nbsp;&nbsp;
 		<a href="https://github.com/ritou/opauth-mixi">mixi</a></td>
 	<td>ritou</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://openid.net" alt="OpenID">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://openid.net" alt="OpenID">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/openid">OpenID</a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://paypal.com" alt="PayPal" width="16"/>&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://paypal.com" alt="PayPal" width="16"/>&nbsp;&nbsp;
 		<a href="https://github.com/rasa/opauth-paypal">PayPal</a></td>
 	<td>rasa</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://weibo.com" alt="Sina Weibo" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://weibo.com" alt="Sina Weibo" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/dgrabla/opauth-sinaweibo">Sina Weibo (新浪微博)</a></td>
 	<td>dgrabla</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://slack.com" alt="Slack" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://slack.com" alt="Slack" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/t1mmen/opauth-slack">Slack</a></td>
 	<td>t1mmen</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://strava.com" alt="Strava" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://strava.com" alt="Strava" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/cslweb/opauth-strava">Strava</a></td>
 	<td>csl-web</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://tumblr.com" alt="Tumblr" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://tumblr.com" alt="Tumblr" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/jelled/opauth-tumblr">Tumblr</a></td>
 	<td>jelled</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://twitter.com" alt="Twitter" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://twitter.com" alt="Twitter" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/twitter"><strong>Twitter</strong></a></td>
 	<td>uzyn</td>
 </tr>
 <tr>
-        <td><img src="http://g.etfv.co/http://vimeo.com" alt="Vimeo" width="16">&nbsp;&nbsp;
+        <td><img src="https://www.google.com/s2/favicons?domain=http://vimeo.com" alt="Vimeo" width="16">&nbsp;&nbsp;
                 <a href="https://github.com/LubosRemplik/opauth-vimeo">Vimeo</a></td>
         <td>LubosRemplik</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://vk.com" alt="VK" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://vk.com" alt="VK" width="16">&nbsp;&nbsp;
 <a href="https://github.com/dgrabla/opauth-vkontakte">VKontakte</a></td>
 	<td>dgrabla</td>
 </tr>
 <tr>
-	<td><img src="http://g.etfv.co/http://developer.yahoo.co.jp" alt="Yahoo! Japan" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=http://developer.yahoo.co.jp" alt="Yahoo! Japan" width="16">&nbsp;&nbsp;
 <a href="https://github.com/ritou/opauth-yahoojp">Yahoo! Japan (YConnect)</a></td>
 	<td>ritou</td>
 </tr>
