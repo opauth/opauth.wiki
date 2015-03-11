@@ -117,6 +117,11 @@ Provider-specific:
 	<td>dgrabla</td>
 </tr>
 <tr>
+	<td><img src="http://g.etfv.co/http://slack.com" alt="Slack" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-slack">Slack</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="http://g.etfv.co/http://strava.com" alt="Strava" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/cslweb/opauth-strava">Strava</a></td>
 	<td>csl-web</td>
