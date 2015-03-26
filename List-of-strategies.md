@@ -132,6 +132,11 @@ Provider-specific:
 	<td>jelled</td>
 </tr>
 <tr>
+	<td><img src="https://www.google.com/s2/favicons?domain=http://trello.com" alt="Trello" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-trello">Trello</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://twitter.com" alt="Twitter" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/twitter"><strong>Twitter</strong></a></td>
 	<td>uzyn</td>
