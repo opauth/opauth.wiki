@@ -142,6 +142,11 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
+	<td><img src="https://www.google.com/s2/favicons?domain=http://ultrareg.knowit.no" alt="Ultrareg" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-ultrareg"><strong>Ultrareg</strong></a></td>
+	<td>uzyn</td>
+</tr>
+<tr>
         <td><img src="https://www.google.com/s2/favicons?domain=http://vimeo.com" alt="Vimeo" width="16">&nbsp;&nbsp;
                 <a href="https://github.com/LubosRemplik/opauth-vimeo">Vimeo</a></td>
         <td>LubosRemplik</td>
