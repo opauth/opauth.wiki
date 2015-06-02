@@ -167,7 +167,7 @@ Provider-specific:
 	<td>ritou</td>
 </tr>
 <tr>
-	<td><img src="http://www.linksalpha.com/images/yammer_icon.png" alt="Yammer" width="16">&nbsp;&nbsp;
+	<td><img src="https://www.google.com/s2/favicons?domain=https://www.yammer.com/" alt="Yammer" width="16">&nbsp;&nbsp;
 <a href="https://github.com/andrej-griniuk/opauth-yammer">Yammer</a></td>
 	<td>andrej-griniuk</td>
 </tr>
