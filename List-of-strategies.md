@@ -127,6 +127,11 @@ Provider-specific:
 	<td>csl-web</td>
 </tr>
 <tr>
+	<td><img src="https://www.google.com/s2/favicons?domain=https://www.timelyapp.com/" alt="Timely" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-timely">Timely</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://tumblr.com" alt="Tumblr" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/jelled/opauth-tumblr">Tumblr</a></td>
 	<td>jelled</td>
