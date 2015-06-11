@@ -123,8 +123,8 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://strava.com" alt="Strava" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/cslweb/opauth-strava">Strava</a></td>
-	<td>csl-web</td>
+		<a href="https://github.com/phillprice/opauth-strava">Strava</a></td>
+	<td>phillprice</td>
 </tr>
 <tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=https://www.timelyapp.com/" alt="Timely" width="16">&nbsp;&nbsp;
