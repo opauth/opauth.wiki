@@ -187,6 +187,7 @@ Generic:
 
 Requested strategies:
 -----------
+- Pinterest
 - CAS
 - LDAP/S
 - Mozilla Persona
