@@ -38,7 +38,7 @@ Configuration array
      - Default value is set pretty high for the case of HTTP-based callbacks, if you use `session` for `callback_transport`, you can set the value to be as low as `'1 second'`.
 
    * `strategy_dir` - _string_ Directory where strategies are located
-     - This is not needed if you install Opauth via [[Composer|Home].
+     - This is not needed if you install Opauth via [[Composer|Home#i-via-composer]].
      - **Default**: `{lib_dir}Strategy/`
 
 
