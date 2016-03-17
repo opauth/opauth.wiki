@@ -67,6 +67,11 @@ Provider-specific:
 	<td>pocket7878</td>
 </tr>
 <tr>
+	<td><img src="https://www.google.com/s2/favicons?domain=http://www.letsfreckle.com" alt="Freckle" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-freckle">Freckle</a></td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://github.com" alt="GitHub" width="16" height="16">&nbsp;&nbsp;
 		<a href="https://github.com/opauth/github">GitHub</a></td>
 	<td>uzyn</td>
