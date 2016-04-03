@@ -203,6 +203,7 @@ Requested strategies:
 - Goodreads
 - Edmodo
 - AOL
+- Plurk (http://plurk.com)
 
 Can't find a strategy? Edit this wiki and make a request.
 
