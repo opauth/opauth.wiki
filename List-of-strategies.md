@@ -7,7 +7,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://www.basecamp.com" alt="Basecamp" width="16">&nbsp;&nbsp;
-<a href="https://github.com/t1mmen/opauth-basecamp">Basecamp (37 signals)</a></td>
+<a href="https://github.com/t1mmen/opauth-basecamp">Basecamp 2.0 (37 signals)</a></td>
 	<td>t1mmen</td>
 </tr>
 <tr>
@@ -17,9 +17,16 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
-		<a href="http://github.com/fancyguy/opauth-bitbucket">Bitbucket</a></td>
+		<a href="http://github.com/fancyguy/opauth-bitbucket">Bitbucket (oAuth 1.0)</a></td>
 	<td>fancyguy</td>
 </tr>
+<tr>
+	<td><img src="https://www.google.com/s2/favicons?domain=http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-bitbucket">Bitbucket (Oauth 2.0)</a></td>
+	<td>t1mmen</td>
+</tr>
+
+
 <tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://bitly.com" alt="Bitly" width="16">&nbsp;&nbsp;
 		<a href="https://github.com/jelled/opauth-bitly">Bitly</a></td>
