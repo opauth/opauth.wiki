@@ -22,7 +22,7 @@ Provider-specific:
 </tr>
 <tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://bitbucket.org" alt="Bitbucket" width="16">&nbsp;&nbsp;
-		<a href="https://github.com/t1mmen/opauth-bitbucket">Bitbucket (Oauth 2.0)</a></td>
+		<a href="https://github.com/t1mmen/opauth-bitbucket">Bitbucket (oAuth 2.0)</a></td>
 	<td>t1mmen</td>
 </tr>
 
