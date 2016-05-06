@@ -119,6 +119,11 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
+	<td><img src="https://www.google.com/s2/favicons?domain=http://www.outlook.com" alt="Outlook">&nbsp;&nbsp;
+		<a href="https://github.com/t1mmen/opauth-outlook">Office.com</a> & Office 365</td>
+	<td>t1mmen</td>
+</tr>
+<tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://paypal.com" alt="PayPal" width="16"/>&nbsp;&nbsp;
 		<a href="https://github.com/rasa/opauth-paypal">PayPal</a></td>
 	<td>rasa</td>
