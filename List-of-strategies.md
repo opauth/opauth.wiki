@@ -216,6 +216,7 @@ Requested strategies:
 - Edmodo
 - AOL
 - Plurk (http://plurk.com)
+- Shopify
 
 Can't find a strategy? Edit this wiki and make a request.
 
