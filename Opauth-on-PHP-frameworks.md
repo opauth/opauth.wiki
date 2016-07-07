@@ -23,6 +23,7 @@ Requested plugins
 - Symfony2 Bundle
 - Slim Framework
 - Phalcon
+- Laravel 5
 
 Edit and add to this list to make a request.
 
