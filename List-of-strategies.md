@@ -218,6 +218,7 @@ Requested strategies:
 - Plurk (http://plurk.com)
 - Shopify
 - Ebay
+
 Can't find a strategy? Edit this wiki and make a request.
 
 See also
