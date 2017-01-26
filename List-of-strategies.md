@@ -104,6 +104,11 @@ Provider-specific:
 	<td>uzyn</td>
 </tr>
 <tr>
+	<td><img src="https://www.google.com/s2/favicons?domain=https://line.me" alt="LINE">&nbsp;&nbsp;
+		<a href="https://github.com/pastatsh/opauth-line">LINE</a></td>
+	<td>pastatsh</td>
+</tr>
+<tr>
 	<td><img src="https://www.google.com/s2/favicons?domain=http://live.com" alt="Live Connect" width="16"/>&nbsp;&nbsp;
 		<a href="https://github.com/opauth/live">(Windows) Live</a></td>
 	<td>uzyn</td>
