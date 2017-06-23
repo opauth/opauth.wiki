@@ -1,4 +1,4 @@
-![Opauth logo](https://raw.github.com/uzyn/opauth.org/master/images/opauth-logo-300px-transparent.png)
+![Opauth logo](https://raw.githubusercontent.com/opauth/opauth.github.io/master/images/opauth-logo-300px-transparent.png)
 
 Opauth is a multi-provider authentication framework for PHP.
 
@@ -10,7 +10,7 @@ Opauth is a multi-provider authentication framework for PHP.
 ------------------
 Pick and choose your favorite installation method:
 
-###i. Via Composer
+### i. Via Composer
 
 [Composer](http://getcomposer.org) is a dependency manager for PHP.
 
@@ -38,7 +38,7 @@ We suggest that you add these packages as well for Facebook, Google and/or Twitt
 
 Run `php composer.phar install`
 
-###ii. Manual download
+### ii. Manual download
 
 Download Opauth ([ZIP](https://github.com/opauth/opauth/zipball/master)) and unzip it.
 
@@ -54,7 +54,7 @@ git clone git://github.com/opauth/facebook.git Facebook
 
 *Note:* You can have `Strategy/` directory anywhere in your system. All you have to do is explicitly define `strategy_dir` in your [[Opauth configuration]].
 
-###iii. As plugin on other PHP frameworks
+### iii. As plugin on other PHP frameworks
 If you are using any of the following PHP frameworks, you can install Opauth as a plugin or extension. Follow the instructions at the respective packages:
 
 - [CakePHP](https://github.com/uzyn/cakephp-opauth) (maintained by [uzyn](https://github.com/uzyn))
