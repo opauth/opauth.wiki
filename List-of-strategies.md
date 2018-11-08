@@ -221,6 +221,7 @@ Requested strategies:
 - Plurk (http://plurk.com)
 - Shopify
 - Ebay
+- Steam
 
 Can't find a strategy? Edit this wiki and make a request.
 
