@@ -222,6 +222,7 @@ Requested strategies:
 - Shopify
 - Ebay
 - Steam
+- Keycloak (http://keycloak.org)
 
 Can't find a strategy? Edit this wiki and make a request.
 
